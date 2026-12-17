@@ -3,8 +3,6 @@
 **Bachelor's Thesis – Degree in Business and Technology, University of Santiago de Compostela**
 **Author:** Sara Domínguez Torres
 
-![Cover](img/imagen.jpeg)
-
 ## Objective
 
 Build a machine learning model based on artificial neural networks that can **predict the overall satisfaction (OSAT) of fast-food restaurant customers** from their ratings of different aspects of the experience (product quality, price, service, atmosphere, etc.), and compare it with a linear regression model used as a baseline.
@@ -19,7 +17,7 @@ Build a machine learning model based on artificial neural networks that can **pr
 
 The original `.csv` file was converted to Excel (`data/dataset_completo.xlsx`) and the variable names were translated into Spanish.
 
-## 🗂️ Repository structure
+## Repository structure
 
 ```
 ├── data/
